@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingTop="8dp"
+    android:paddingBottom="8dp">
+
+    <TextView
+        android:id="@+id/key_result_text"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:textAppearance="@style/TextAppearance.MaterialComponents.Subtitle1"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        tools:text="Complete 3 coding katas per week" />
+
+    <com.google.android.material.chip.Chip
+        android:id="@+id/key_result_metric_chip"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        app:chipIcon="@drawable/ic_baseline_speed_24"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/key_result_text"
+        tools:text="System Metric: Number of katas" />
+
+    <GridLayout
+        android:id="@+id/progress_bubbles_layout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:columnCount="7"
+        app:layout_constraintTop_toBottomOf="@id/key_result_metric_chip"
+        tools:layout_editor_absoluteX="0dp">
+
+        <!-- Progress bubbles will be added here dynamically -->
+
+    </GridLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">okru</string>
+
+    <!--
+    This is a placeholder for the Google Sign-In web client ID.
+    Do not change this value manually.
+    It will be automatically replaced by the Google Services Gradle plugin during the build process
+    after you add your google-services.json file to the app/ directory.
+    -->
+    <string name="default_web_client_id" translatable="false">YOUR_WEB_CLIENT_ID</string>
+</resources>

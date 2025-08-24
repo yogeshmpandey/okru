@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/loginFragment">
+
+    <fragment
+        android:id="@+id/loginFragment"
+        android:name="com.okru.app.auth.LoginFragment"
+        android:label="fragment_login"
+        tools:layout="@layout/fragment_login" >
+        <action
+            android:id="@+id/action_loginFragment_to_homeFragment"
+            app:destination="@id/homeFragment"
+            app:popUpTo="@id/loginFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.okru.app.features.HomeFragment"
+        android:label="fragment_home"
+        tools:layout="@layout/fragment_home" >
+        <action
+            android:id="@+id/action_homeFragment_to_loginFragment"
+            app:destination="@id/loginFragment"
+            app:popUpTo="@id/homeFragment"
+            app:popUpToInclusive="true" />
+        <action
+            android:id="@+id/action_homeFragment_to_okrFragment"
+            app:destination="@id/okrFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_coPomFragment"
+            app:destination="@id/coPomFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_socialFragment"
+            app:destination="@id/socialFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/socialFragment"
+        android:name="com.okru.app.features.SocialFragment"
+        android:label="fragment_social"
+        tools:layout="@layout/fragment_social" />
+
+    <fragment
+        android:id="@+id/coPomFragment"
+        android:name="com.okru.app.features.CoPomFragment"
+        android:label="fragment_copom"
+        tools:layout="@layout/fragment_copom" />
+
+    <fragment
+        android:id="@+id/okrFragment"
+        android:name="com.okru.app.features.OkrFragment"
+        android:label="fragment_okr"
+        tools:layout="@layout/fragment_okr" >
+        <action
+            android:id="@+id/action_okrFragment_to_editOkrFragment"
+            app:destination="@id/editOkrFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/editOkrFragment"
+        android:name="com.okru.app.features.EditOkrFragment"
+        android:label="fragment_edit_okr"
+        tools:layout="@layout/fragment_edit_okr" />
+
+</navigation>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#1976d2</color>
+    <color name="primary_light">#4791db</color>
+    <color name="primary_dark">#115293</color>
+    <color name="secondary">#dc004e</color>
+    <color name="secondary_light">#e33371</color>
+    <color name="secondary_dark">#9a0036</color>
+
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="gray">#888888</color>
+
+    <!-- Progress bubble colors -->
+    <color name="progress_red">#c0392b</color>
+    <color name="progress_yellow">#f1c40f</color>
+    <color name="progress_green">#27ae60</color>
+    <color name="progress_gray">#bdc3c7</color>
+</resources>
