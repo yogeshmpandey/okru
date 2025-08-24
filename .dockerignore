@@ -1,0 +1,17 @@
+# dependencies
+node_modules/
+
+# build artifacts
+build/
+
+# git files
+.git/
+.github/
+
+# docker files
+Dockerfile
+.dockerignore
+
+# logs
+npm-debug.log
+yarn-error.log

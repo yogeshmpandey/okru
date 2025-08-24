@@ -12,5 +12,7 @@ const config = {
 };
 
 firebase.initializeApp(config);
-firebase.analytics();
+if (typeof firebase.analytics === 'function') {
+  firebase.analytics();
+}
 export default firebase;
