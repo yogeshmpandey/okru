@@ -17,3 +17,41 @@ For any feedback, comments or discussion, you can reach out to me at vivekaithal
 - `yarn start` to develop
 - `yarn build` to build
 - push to master; Github Actions will push to gh-pages
+
+## Running with Docker
+
+This application has been containerized and can be run using Docker.
+
+### Prerequisites
+
+- Docker
+- Docker Compose (optional, for easier management)
+
+### Using Docker
+
+1.  **Build the Docker image:**
+    ```sh
+    docker build -t okrd-app .
+    ```
+
+2.  **Run the Docker container:**
+    ```sh
+    docker run -d -p 8080:80 --name okrd-app-container okrd-app
+    ```
+    The application will be available at `http://localhost:8080`.
+
+### Using Docker Compose
+
+For a simpler setup, you can use the provided `docker-compose.yml` file.
+
+1.  **Build and run the container:**
+    ```sh
+    docker-compose up
+    ```
+    To run in detached mode, use `docker-compose up -d`.
+
+    The application will be available at `http://localhost:8080`.
+
+### Data Persistence
+
+This is a frontend application that connects to Firebase for its backend and data storage. The Docker container is stateless, and all application data is persisted in the cloud via Firebase. There is no local data that needs to be persisted in a volume.
